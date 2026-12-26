@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2-alpha.1 - 2026-12-26
+
+- Add English and Japanese documentation
+- Satisfy the wider default ruff rule set
+
 ## 1.0.1 - 2026-07-10
 
 - Stop embedding R2 API tokens in generated DuckDB SQL
